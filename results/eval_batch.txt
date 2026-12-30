@@ -1,0 +1,63 @@
+48 ảnh | nhãn chuẩn 8686 hạt, máy tách 8501, khớp 8332
+recall 0.959, precision 0.980, lệch đếm TB 3.9 hạt/ảnh
+Độ dịch nhãn đã bù (px): {'dx': {'min': -9.0, '50%': -0.75, 'max': 1.0}, 'dy': {'min': -58.5, '50%': -21.0, 'max': 1.5}}
+      truth  detected  matched
+code                          
+AP      620       609      603
+BN      474       470      465
+F&S     838       821      798
+IM      158       136      118
+MY      852       851      820
+NOR    4140      4044     3988
+SD      258       258      258
+UN     1346      1312     1282
+
+== Ảnh nhiều hạt, phần chấm (không dùng để chọn ngưỡng): 4566 hạt
+accuracy 0.746 | recall cân bằng 0.772 | macro F1 0.691
+    nhãn  số hạt  precision  recall    F1
+     Tốt    2180      0.820   0.728 0.771
+      Vỡ     285      0.623   0.888 0.732
+    Hỏng    2042      0.721   0.746 0.733
+Tạp chất      59      0.413   0.729 0.528
+pred       Tốt   Vỡ  Hỏng  Tạp chất  Không xác định
+label                                              
+Tốt       1586    7   563        20               4
+Vỡ           2  253    17        11               2
+Hỏng       345  144  1523        30               0
+Tạp chất     0    2     8        43               6
+Theo mã GrainSet (tỷ lệ):
+pred  Hỏng  Không xác định  Tạp chất   Tốt    Vỡ
+code                                            
+AP    0.39            0.00      0.01  0.24  0.36
+BN    0.06            0.01      0.04  0.01  0.89
+F&S   0.64            0.00      0.02  0.32  0.01
+IM    0.14            0.10      0.73  0.00  0.03
+MY    0.74            0.00      0.03  0.14  0.08
+NOR   0.26            0.00      0.01  0.73  0.00
+SD    0.49            0.00      0.02  0.49  0.00
+UN    0.97            0.00      0.00  0.02  0.00
+
+== Ảnh nhiều hạt, tất cả: 8332 hạt
+accuracy 0.734 | recall cân bằng 0.783 | macro F1 0.696
+    nhãn  số hạt  precision  recall    F1
+     Tốt    3988      0.810   0.715 0.760
+      Vỡ     465      0.583   0.888 0.704
+    Hỏng    3761      0.710   0.733 0.721
+Tạp chất     118      0.482   0.797 0.601
+pred       Tốt   Vỡ  Hỏng  Tạp chất  Không xác định
+label                                              
+Tốt       2853   10  1080        37               8
+Vỡ           4  413    31        15               2
+Hỏng       665  284  2757        49               6
+Tạp chất     0    2    16        94               6
+Theo mã GrainSet (tỷ lệ):
+pred  Hỏng  Không xác định  Tạp chất   Tốt    Vỡ
+code                                            
+AP    0.43            0.00      0.02  0.24  0.31
+BN    0.07            0.00      0.03  0.01  0.89
+F&S   0.65            0.00      0.02  0.31  0.02
+IM    0.14            0.05      0.80  0.00  0.02
+MY    0.74            0.00      0.02  0.15  0.09
+NOR   0.27            0.00      0.01  0.72  0.00
+SD    0.48            0.02      0.02  0.49  0.00
+UN    0.97            0.00      0.00  0.02  0.01

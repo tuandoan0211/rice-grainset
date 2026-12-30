@@ -1,0 +1,51 @@
+Tách hạt: IoU 0.948, Dice 0.973
+
+== Tập test, dùng cả hai góc chụp: 3100 hạt
+accuracy 0.848 | recall cân bằng 0.853 | macro F1 0.829
+    nhãn  số hạt  precision  recall    F1
+     Tốt    2000      0.948   0.853 0.898
+      Vỡ     150      0.774   0.913 0.838
+    Hỏng     750      0.667   0.832 0.740
+Tạp chất     200      0.867   0.815 0.840
+pred       Tốt   Vỡ  Hỏng  Tạp chất  Không xác định
+label                                              
+Tốt       1706    1   293         0               0
+Vỡ           1  137     9         3               0
+Hỏng        91   13   624        22               0
+Tạp chất     1   26    10       163               0
+Theo mã GrainSet (tỷ lệ):
+pred  Hỏng  Tạp chất   Tốt    Vỡ
+code                            
+AP    0.83      0.01  0.13  0.04
+BN    0.06      0.02  0.01  0.91
+F&S   0.74      0.07  0.19  0.00
+IM    0.05      0.82  0.00  0.13
+MY    0.89      0.03  0.07  0.01
+NOR   0.15      0.00  0.85  0.00
+SD    0.75      0.03  0.23  0.00
+UN    0.95      0.01  0.00  0.03
+
+== Tập test, chỉ một góc chụp: 3100 hạt
+accuracy 0.857 | recall cân bằng 0.824 | macro F1 0.812
+    nhãn  số hạt  precision  recall    F1
+     Tốt    2000      0.909   0.918 0.913
+      Vỡ     150      0.720   0.907 0.802
+    Hỏng     750      0.750   0.713 0.731
+Tạp chất     200      0.849   0.760 0.802
+pred_1_goc   Tốt   Vỡ  Hỏng  Tạp chất  Không xác định
+label                                                
+Tốt         1835    1   164         0               0
+Vỡ             3  136     7         4               0
+Hỏng         177   15   535        23               0
+Tạp chất       4   37     7       152               0
+Theo mã GrainSet (tỷ lệ):
+pred_1_goc  Hỏng  Tạp chất   Tốt    Vỡ
+code                                  
+AP          0.66      0.01  0.29  0.04
+BN          0.05      0.03  0.02  0.91
+F&S         0.57      0.07  0.37  0.00
+IM          0.04      0.76  0.02  0.18
+MY          0.80      0.04  0.15  0.01
+NOR         0.08      0.00  0.92  0.00
+SD          0.60      0.03  0.37  0.00
+UN          0.94      0.01  0.00  0.05
